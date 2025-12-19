@@ -1,0 +1,30 @@
+<div class="card">
+
+  <h2>Cadastro de Cliente</h2>
+  <p>Informe os dados do cliente</p>
+
+  <div class="grid">
+    <input type="text" placeholder="Nome" [(ngModel)]="cliente.nome">
+    <input type="text" placeholder="CPF" [(ngModel)]="cliente.cpfCnpj">
+
+    <input type="text" placeholder="Telefone" [(ngModel)]="cliente.telefone">
+    <input type="email" placeholder="Email" [(ngModel)]="cliente.email">
+
+    <input type="date" [(ngModel)]="cliente.dataDeNascimento">
+    <input type="text" placeholder="CEP" [(ngModel)]="cliente.endereco.cep">
+
+    <input type="text" placeholder="Rua" [(ngModel)]="cliente.endereco.rua">
+    <input type="text" placeholder="Número" [(ngModel)]="cliente.endereco.numero">
+
+    <input type="text" placeholder="Complemento" [(ngModel)]="cliente.endereco.complemento">
+    <input type="text" placeholder="Bairro" [(ngModel)]="cliente.endereco.bairro">
+
+    <input type="text" placeholder="Cidade" [(ngModel)]="cliente.endereco.cidade">
+    <input type="text" placeholder="Estado" [(ngModel)]="cliente.endereco.estado">
+  </div>
+
+  <button class="btn-primary" (click)="salvar()">
+    Cadastrar Cliente
+  </button>
+
+</div>

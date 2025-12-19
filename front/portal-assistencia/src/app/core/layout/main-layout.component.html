@@ -1,0 +1,51 @@
+<mat-sidenav-container class="layout-container">
+
+  <!-- SIDEBAR -->
+  <mat-sidenav class="sidebar" mode="side" opened>
+
+    <div class="logo">
+      França - Serviços de TI
+    </div>
+
+    <nav class="menu">
+
+      <button class="menu-item active" routerLink="/dashboard">
+        <mat-icon>dashboard</mat-icon>
+        <span>Dashboard</span>
+      </button>
+
+      <button class="menu-item" routerLink="/clientes">
+        <mat-icon>people</mat-icon>
+        <span>Clientes</span>
+      </button>
+
+      <button class="menu-item" routerLink="/produtos">
+        <mat-icon>inventory</mat-icon>
+        <span>Produtos</span>
+      </button>
+
+      <button class="menu-item">
+        <mat-icon>build</mat-icon>
+        <span>Ordens de Serviço</span>
+      </button>
+
+    </nav>
+
+  </mat-sidenav>
+
+  <!-- CONTEÚDO -->
+  <mat-sidenav-content>
+
+    <!-- TOPBAR -->
+    <mat-toolbar class="topbar">
+      <span class="greeting">{{ saudacao }}, {{ usuario }}</span>
+      <span class="date">{{ dataAtual }}</span>
+    </mat-toolbar>
+
+    <main class="content">
+      <router-outlet></router-outlet>
+    </main>
+
+  </mat-sidenav-content>
+
+</mat-sidenav-container>

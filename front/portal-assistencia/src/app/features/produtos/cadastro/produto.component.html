@@ -1,0 +1,51 @@
+<div class="card">
+
+
+<h2>Cadastro de Produto</h2>
+<p>Informe os dados do produto</p>
+
+
+<div class="grid">
+
+
+<input type="text" placeholder="Nome" [(ngModel)]="produto.nome">
+
+
+<select [(ngModel)]="produto.categoria">
+<option value="">Categoria</option>
+<option *ngFor="let c of categorias" [value]="c">{{ c }}</option>
+</select>
+
+
+<input type="text" placeholder="Marca" [(ngModel)]="produto.marca">
+<input type="text" placeholder="Modelo" [(ngModel)]="produto.modelo">
+
+
+<input type="text" placeholder="Número de Série / IMEI" [(ngModel)]="produto.numeroSerieImei">
+
+
+<input type="number" placeholder="Valor de Compra" [(ngModel)]="produto.valorCompra">
+
+
+<input type="number" placeholder="Quantidade em Estoque" [(ngModel)]="produto.quantidadeEstoque">
+
+
+<input type="text" placeholder="Fornecedor" [(ngModel)]="produto.fornecedor">
+<input type="text" placeholder="Código de Barras" [(ngModel)]="produto.codigoBarras">
+
+
+<input type="text" placeholder="Localização no Estoque" [(ngModel)]="produto.localizacaoEstoque">
+
+
+<textarea placeholder="Descrição" rows="3" [(ngModel)]="produto.descricao"></textarea>
+
+
+</div>
+
+
+<button class="btn-primary" (click)="salvar()">
+Cadastrar Produto
+</button>
+
+
+</div>

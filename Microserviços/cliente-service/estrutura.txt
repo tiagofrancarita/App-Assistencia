@@ -1,0 +1,390 @@
+Listagem de caminhos de pasta para o volume Dados
+O número de série do volume é F04C-B3F1
+D:.
+¦   .gitattributes
+¦   .gitignore
+¦   estrutura.txt
+¦   HELP.md
+¦   mvnw
+¦   mvnw.cmd
+¦   pom.xml
+¦   
++---.idea
+¦   ¦   .gitignore
+¦   ¦   aws.xml
+¦   ¦   cliente-service.iml
+¦   ¦   compiler.xml
+¦   ¦   encodings.xml
+¦   ¦   jarRepositories.xml
+¦   ¦   misc.xml
+¦   ¦   vcs.xml
+¦   ¦   workspace.xml
+¦   ¦   
+¦   +---inspectionProfiles
+¦           Project_Default.xml
+¦           
++---.mvn
+¦   +---wrapper
+¦           maven-wrapper.properties
+¦           
++---logs
+¦       clientes-service.log
+¦       clientes-service.log.2025-10-26.0.gz
+¦       clientes-service.log.2025-10-27.0.gz
+¦       clientes-service.log.2025-12-06.0.gz
+¦       clientes-service.log.2025-12-07.0.gz
+¦       clientes-service.log.2025-12-08.0.gz
+¦       
++---src
+¦   +---main
+¦   ¦   +---java
+¦   ¦   ¦   +---br
+¦   ¦   ¦       +---com
+¦   ¦   ¦           +---franca
+¦   ¦   ¦               +---cliente_service
+¦   ¦   ¦                   ¦   ClienteServiceApplication.java
+¦   ¦   ¦                   ¦   
+¦   ¦   ¦                   +---application
+¦   ¦   ¦                   ¦   +---dto
+¦   ¦   ¦                   ¦   ¦       ApiCepResponseDTO.java
+¦   ¦   ¦                   ¦   ¦       ClienteDTO.java
+¦   ¦   ¦                   ¦   ¦       EnderecoDTO.java
+¦   ¦   ¦                   ¦   ¦       ViaCepResponseDTO.java
+¦   ¦   ¦                   ¦   ¦       
+¦   ¦   ¦                   ¦   +---mapper
+¦   ¦   ¦                   ¦   ¦       ClienteMapper.java
+¦   ¦   ¦                   ¦   ¦       EnderecoMapper.java
+¦   ¦   ¦                   ¦   ¦       
+¦   ¦   ¦                   ¦   +---usecase
+¦   ¦   ¦                   ¦           BuscarEnderecoPorCepUseCaseImpl.java
+¦   ¦   ¦                   ¦           ClienteUseCaseImpl.java
+¦   ¦   ¦                   ¦           
+¦   ¦   ¦                   +---domain
+¦   ¦   ¦                   ¦   +---model
+¦   ¦   ¦                   ¦   ¦       Cliente.java
+¦   ¦   ¦                   ¦   ¦       Endereco.java
+¦   ¦   ¦                   ¦   ¦       
+¦   ¦   ¦                   ¦   +---repository
+¦   ¦   ¦                   ¦   ¦       ClienteRepository.java
+¦   ¦   ¦                   ¦   ¦       
+¦   ¦   ¦                   ¦   +---usecases
+¦   ¦   ¦                   ¦           BuscarEnderecoPorCepUseCase.java
+¦   ¦   ¦                   ¦           ClienteUseCase.java
+¦   ¦   ¦                   ¦           
+¦   ¦   ¦                   +---exceptions
+¦   ¦   ¦                   ¦       CampoObrigatorioException.java
+¦   ¦   ¦                   ¦       ClienteAtivoNaoPodeSerDeletadoException.java
+¦   ¦   ¦                   ¦       ClienteComVinculosException.java
+¦   ¦   ¦                   ¦       ClienteDelecaoException.java
+¦   ¦   ¦                   ¦       ClienteMenorDeIdadeException.java
+¦   ¦   ¦                   ¦       ClienteNotFoundException.java
+¦   ¦   ¦                   ¦       CpfCnpjDuplicadoException.java
+¦   ¦   ¦                   ¦       CPFInvalidoException.java
+¦   ¦   ¦                   ¦       DataNascimentoInvalidaException.java
+¦   ¦   ¦                   ¦       EmailInvalidoException.java
+¦   ¦   ¦                   ¦       EmailJaExistenteException.java
+¦   ¦   ¦                   ¦       GlobalExceptionHandler.java
+¦   ¦   ¦                   ¦       IdInvalidoException.java
+¦   ¦   ¦                   ¦       NenhumClienteEncontradoException.java
+¦   ¦   ¦                   ¦       TelefoneInvalidoException.java
+¦   ¦   ¦                   ¦       
+¦   ¦   ¦                   +---infrastructure
+¦   ¦   ¦                   ¦   +---config
+¦   ¦   ¦                   ¦   ¦       FeignConfig.java
+¦   ¦   ¦                   ¦   ¦       OpenApiConfig.java
+¦   ¦   ¦                   ¦   ¦       RestTemplateConfig.java
+¦   ¦   ¦                   ¦   ¦       SecurityConfig.java
+¦   ¦   ¦                   ¦   ¦       WebClientConfig.java
+¦   ¦   ¦                   ¦   ¦       
+¦   ¦   ¦                   ¦   +---feing
+¦   ¦   ¦                   ¦   ¦       ApiCepClient.java
+¦   ¦   ¦                   ¦   ¦       OrdemServicoClient.java
+¦   ¦   ¦                   ¦   ¦       ViaCepClient.java
+¦   ¦   ¦                   ¦   ¦       
+¦   ¦   ¦                   ¦   +---outro
+¦   ¦   ¦                   ¦   +---persistence
+¦   ¦   ¦                   ¦           ClienteJpaRepository.java
+¦   ¦   ¦                   ¦           ClienteRepositoryImpl.java
+¦   ¦   ¦                   ¦           
+¦   ¦   ¦                   +---presentation
+¦   ¦   ¦                   ¦   +---controller
+¦   ¦   ¦                   ¦   ¦       CepController.java
+¦   ¦   ¦                   ¦   ¦       ClienteController.java
+¦   ¦   ¦                   ¦   ¦       
+¦   ¦   ¦                   ¦   +---outro
+¦   ¦   ¦                   +---util
+¦   ¦   ¦                           DataValidator.java
+¦   ¦   ¦                           EmailUtil.java
+¦   ¦   ¦                           EnderecoUtil.java
+¦   ¦   ¦                           TelefoneUtil.java
+¦   ¦   ¦                           ValidadorCPF.java
+¦   ¦   ¦                           
+¦   ¦   +---resources
+¦   ¦       ¦   application.properties
+¦   ¦       ¦   
+¦   ¦       +---db
+¦   ¦           +---migration
+¦   +---test
+¦       +---java
+¦           +---br
+¦               +---com
+¦                   +---franca
+¦                       +---cliente_service
+¦                           ¦   ClienteServiceApplicationTests.java
+¦                           ¦   
+¦                           +---contract
+¦                           +---e2e
+¦                           +---integration
+¦                           +---unit
++---target
+    ¦   cliente-service-0.0.1-SNAPSHOT.jar
+    ¦   cliente-service-0.0.1-SNAPSHOT.jar.original
+    ¦   jacoco.exec
+    ¦   
+    +---classes
+    ¦   ¦   application.properties
+    ¦   ¦   
+    ¦   +---br
+    ¦       +---com
+    ¦           +---franca
+    ¦               +---cliente_service
+    ¦                   ¦   ClienteServiceApplication.class
+    ¦                   ¦   
+    ¦                   +---application
+    ¦                   ¦   +---dto
+    ¦                   ¦   ¦       ApiCepResponseDTO$ApiCepResponseDTOBuilder.class
+    ¦                   ¦   ¦       ApiCepResponseDTO.class
+    ¦                   ¦   ¦       ClienteDTO$ClienteDTOBuilder.class
+    ¦                   ¦   ¦       ClienteDTO.class
+    ¦                   ¦   ¦       EnderecoDTO$EnderecoDTOBuilder.class
+    ¦                   ¦   ¦       EnderecoDTO.class
+    ¦                   ¦   ¦       ViaCepResponseDTO$ViaCepResponseDTOBuilder.class
+    ¦                   ¦   ¦       ViaCepResponseDTO.class
+    ¦                   ¦   ¦       
+    ¦                   ¦   +---mapper
+    ¦                   ¦   ¦       ClienteMapper.class
+    ¦                   ¦   ¦       EnderecoMapper.class
+    ¦                   ¦   ¦       
+    ¦                   ¦   +---usecase
+    ¦                   ¦           BuscarEnderecoPorCepUseCaseImpl.class
+    ¦                   ¦           ClienteUseCaseImpl.class
+    ¦                   ¦           
+    ¦                   +---domain
+    ¦                   ¦   +---model
+    ¦                   ¦   ¦       Cliente$ClienteBuilder.class
+    ¦                   ¦   ¦       Cliente.class
+    ¦                   ¦   ¦       Endereco$EnderecoBuilder.class
+    ¦                   ¦   ¦       Endereco.class
+    ¦                   ¦   ¦       
+    ¦                   ¦   +---repository
+    ¦                   ¦   ¦       ClienteRepository.class
+    ¦                   ¦   ¦       
+    ¦                   ¦   +---usecases
+    ¦                   ¦           BuscarEnderecoPorCepUseCase.class
+    ¦                   ¦           ClienteUseCase.class
+    ¦                   ¦           
+    ¦                   +---exceptions
+    ¦                   ¦       CampoObrigatorioException.class
+    ¦                   ¦       ClienteAtivoNaoPodeSerDeletadoException.class
+    ¦                   ¦       ClienteComVinculosException.class
+    ¦                   ¦       ClienteDelecaoException.class
+    ¦                   ¦       ClienteMenorDeIdadeException.class
+    ¦                   ¦       ClienteNotFoundException.class
+    ¦                   ¦       CpfCnpjDuplicadoException.class
+    ¦                   ¦       CPFInvalidoException.class
+    ¦                   ¦       DataNascimentoInvalidaException.class
+    ¦                   ¦       EmailInvalidoException.class
+    ¦                   ¦       EmailJaExistenteException.class
+    ¦                   ¦       GlobalExceptionHandler.class
+    ¦                   ¦       IdInvalidoException.class
+    ¦                   ¦       NenhumClienteEncontradoException.class
+    ¦                   ¦       TelefoneInvalidoException.class
+    ¦                   ¦       
+    ¦                   +---infrastructure
+    ¦                   ¦   +---config
+    ¦                   ¦   ¦       FeignConfig.class
+    ¦                   ¦   ¦       OpenApiConfig.class
+    ¦                   ¦   ¦       RestTemplateConfig.class
+    ¦                   ¦   ¦       SecurityConfig.class
+    ¦                   ¦   ¦       WebClientConfig.class
+    ¦                   ¦   ¦       
+    ¦                   ¦   +---feing
+    ¦                   ¦   ¦       ApiCepClient.class
+    ¦                   ¦   ¦       OrdemServicoClient.class
+    ¦                   ¦   ¦       ViaCepClient.class
+    ¦                   ¦   ¦       
+    ¦                   ¦   +---persistence
+    ¦                   ¦           ClienteJpaRepository.class
+    ¦                   ¦           ClienteRepositoryImpl.class
+    ¦                   ¦           
+    ¦                   +---presentation
+    ¦                   ¦   +---controller
+    ¦                   ¦           CepController.class
+    ¦                   ¦           ClienteController.class
+    ¦                   ¦           
+    ¦                   +---util
+    ¦                           DataValidator.class
+    ¦                           EmailUtil.class
+    ¦                           EnderecoUtil$EnderecoUtilBuilder.class
+    ¦                           EnderecoUtil.class
+    ¦                           TelefoneUtil.class
+    ¦                           ValidadorCPF.class
+    ¦                           
+    +---generated-sources
+    ¦   +---annotations
+    +---generated-test-sources
+    ¦   +---test-annotations
+    +---maven-archiver
+    ¦       pom.properties
+    ¦       
+    +---maven-status
+    ¦   +---maven-compiler-plugin
+    ¦       +---compile
+    ¦       ¦   +---default-compile
+    ¦       ¦           createdFiles.lst
+    ¦       ¦           inputFiles.lst
+    ¦       ¦           
+    ¦       +---testCompile
+    ¦           +---default-testCompile
+    ¦                   createdFiles.lst
+    ¦                   inputFiles.lst
+    ¦                   
+    +---site
+    ¦   +---jacoco
+    ¦       ¦   index.html
+    ¦       ¦   jacoco-sessions.html
+    ¦       ¦   jacoco.csv
+    ¦       ¦   jacoco.xml
+    ¦       ¦   
+    ¦       +---br.com.franca.cliente_service
+    ¦       ¦       ClienteServiceApplication.html
+    ¦       ¦       ClienteServiceApplication.java.html
+    ¦       ¦       index.html
+    ¦       ¦       index.source.html
+    ¦       ¦       
+    ¦       +---br.com.franca.cliente_service.application.mapper
+    ¦       ¦       ClienteMapper.html
+    ¦       ¦       ClienteMapper.java.html
+    ¦       ¦       EnderecoMapper.html
+    ¦       ¦       EnderecoMapper.java.html
+    ¦       ¦       index.html
+    ¦       ¦       index.source.html
+    ¦       ¦       
+    ¦       +---br.com.franca.cliente_service.application.usecase
+    ¦       ¦       BuscarEnderecoPorCepUseCaseImpl.html
+    ¦       ¦       BuscarEnderecoPorCepUseCaseImpl.java.html
+    ¦       ¦       ClienteUseCaseImpl.html
+    ¦       ¦       ClienteUseCaseImpl.java.html
+    ¦       ¦       index.html
+    ¦       ¦       index.source.html
+    ¦       ¦       
+    ¦       +---br.com.franca.cliente_service.exceptions
+    ¦       ¦       CampoObrigatorioException.html
+    ¦       ¦       CampoObrigatorioException.java.html
+    ¦       ¦       ClienteAtivoNaoPodeSerDeletadoException.html
+    ¦       ¦       ClienteAtivoNaoPodeSerDeletadoException.java.html
+    ¦       ¦       ClienteComVinculosException.html
+    ¦       ¦       ClienteComVinculosException.java.html
+    ¦       ¦       ClienteDelecaoException.html
+    ¦       ¦       ClienteDelecaoException.java.html
+    ¦       ¦       ClienteMenorDeIdadeException.html
+    ¦       ¦       ClienteMenorDeIdadeException.java.html
+    ¦       ¦       ClienteNotFoundException.html
+    ¦       ¦       ClienteNotFoundException.java.html
+    ¦       ¦       CpfCnpjDuplicadoException.html
+    ¦       ¦       CpfCnpjDuplicadoException.java.html
+    ¦       ¦       CPFInvalidoException.html
+    ¦       ¦       CPFInvalidoException.java.html
+    ¦       ¦       DataNascimentoInvalidaException.html
+    ¦       ¦       DataNascimentoInvalidaException.java.html
+    ¦       ¦       EmailInvalidoException.html
+    ¦       ¦       EmailInvalidoException.java.html
+    ¦       ¦       EmailJaExistenteException.html
+    ¦       ¦       EmailJaExistenteException.java.html
+    ¦       ¦       GlobalExceptionHandler.html
+    ¦       ¦       GlobalExceptionHandler.java.html
+    ¦       ¦       IdInvalidoException.html
+    ¦       ¦       IdInvalidoException.java.html
+    ¦       ¦       index.html
+    ¦       ¦       index.source.html
+    ¦       ¦       NenhumClienteEncontradoException.html
+    ¦       ¦       NenhumClienteEncontradoException.java.html
+    ¦       ¦       TelefoneInvalidoException.html
+    ¦       ¦       TelefoneInvalidoException.java.html
+    ¦       ¦       
+    ¦       +---br.com.franca.cliente_service.infrastructure.config
+    ¦       ¦       FeignConfig.html
+    ¦       ¦       FeignConfig.java.html
+    ¦       ¦       index.html
+    ¦       ¦       index.source.html
+    ¦       ¦       OpenApiConfig.html
+    ¦       ¦       OpenApiConfig.java.html
+    ¦       ¦       RestTemplateConfig.html
+    ¦       ¦       RestTemplateConfig.java.html
+    ¦       ¦       SecurityConfig.html
+    ¦       ¦       SecurityConfig.java.html
+    ¦       ¦       WebClientConfig.html
+    ¦       ¦       WebClientConfig.java.html
+    ¦       ¦       
+    ¦       +---br.com.franca.cliente_service.infrastructure.persistence
+    ¦       ¦       ClienteRepositoryImpl.html
+    ¦       ¦       ClienteRepositoryImpl.java.html
+    ¦       ¦       index.html
+    ¦       ¦       index.source.html
+    ¦       ¦       
+    ¦       +---br.com.franca.cliente_service.presentation.controller
+    ¦       ¦       CepController.html
+    ¦       ¦       CepController.java.html
+    ¦       ¦       ClienteController.html
+    ¦       ¦       ClienteController.java.html
+    ¦       ¦       index.html
+    ¦       ¦       index.source.html
+    ¦       ¦       
+    ¦       +---br.com.franca.cliente_service.util
+    ¦       ¦       DataValidator.html
+    ¦       ¦       DataValidator.java.html
+    ¦       ¦       EmailUtil.html
+    ¦       ¦       EmailUtil.java.html
+    ¦       ¦       EnderecoUtil.html
+    ¦       ¦       EnderecoUtil.java.html
+    ¦       ¦       index.html
+    ¦       ¦       index.source.html
+    ¦       ¦       TelefoneUtil.html
+    ¦       ¦       TelefoneUtil.java.html
+    ¦       ¦       ValidadorCPF.html
+    ¦       ¦       ValidadorCPF.java.html
+    ¦       ¦       
+    ¦       +---jacoco-resources
+    ¦               branchfc.gif
+    ¦               branchnc.gif
+    ¦               branchpc.gif
+    ¦               bundle.gif
+    ¦               class.gif
+    ¦               down.gif
+    ¦               greenbar.gif
+    ¦               group.gif
+    ¦               method.gif
+    ¦               package.gif
+    ¦               prettify.css
+    ¦               prettify.js
+    ¦               redbar.gif
+    ¦               report.css
+    ¦               report.gif
+    ¦               session.gif
+    ¦               sort.gif
+    ¦               sort.js
+    ¦               source.gif
+    ¦               up.gif
+    ¦               
+    +---surefire-reports
+    ¦       2025-10-07T21-13-11_086.dumpstream
+    ¦       br.com.franca.cliente_service.ClienteServiceApplicationTests.txt
+    ¦       TEST-br.com.franca.cliente_service.ClienteServiceApplicationTests.xml
+    ¦       
+    +---test-classes
+        +---br
+            +---com
+                +---franca
+                    +---cliente_service
+                            ClienteServiceApplicationTests.class
+                            

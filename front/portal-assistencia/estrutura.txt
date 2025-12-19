@@ -1,0 +1,45 @@
+Listagem de caminhos de pasta para o volume Dados
+O número de série do volume é F04C-B3F1
+D:\REPOSITORIOS\APP ASSISTENCIA\FRONT\PORTAL-ASSISTENCIA\SRC
+¦   index.html
+¦   main.server.ts
+¦   main.ts
+¦   styles.scss
+¦   
++---app
+¦   ¦   app.component.ts
+¦   ¦   app.config.server.ts
+¦   ¦   app.config.ts
+¦   ¦   app.routes.ts
+¦   ¦   
+¦   +---core
+¦   ¦   ¦   core.providers.ts
+¦   ¦   ¦   
+¦   ¦   +---auth
+¦   ¦   ¦       auth.guard.ts
+¦   ¦   ¦       auth.service.ts
+¦   ¦   ¦       jwt.interceptor.ts
+¦   ¦   ¦       token-storage.service.ts
+¦   ¦   ¦       
+¦   ¦   +---layout
+¦   ¦           main-layout.component.html
+¦   ¦           main-layout.component.scss
+¦   ¦           main-layout.component.ts
+¦   ¦           
+¦   +---features
+¦       +---auth
+¦       ¦   +---login
+¦       ¦   ¦       login.component.html
+¦       ¦   ¦       login.component.scss
+¦       ¦   ¦       login.component.ts
+¦       ¦   ¦       
+¦       ¦   +---teste
+¦       +---dashboard
+¦               dashboard.component.html
+¦               dashboard.component.scss
+¦               dashboard.component.ts
+¦               dashboard.service.ts
+¦               
++---environments
+        environment.ts
+        

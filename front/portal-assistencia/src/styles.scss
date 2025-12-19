@@ -1,0 +1,66 @@
+:root {
+  --bg-page: #f5f7fa;
+  --primary: #2563eb;
+  --text-main: #1f2937;
+  --text-muted: #6b7280;
+  --border-soft: #e5e7eb;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Roboto, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+}
+
+/* ================= TOAST / SNACKBAR ================= */
+
+.toast {
+  position: fixed !important;
+  top: 80px !important; // ou experimente 100px se quiser mais espaço
+  right: 20px !important;
+  z-index: 1000 !important;
+
+  max-width: 360px !important;
+  padding: 14px 18px !important;
+  border-radius: 14px !important;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25) !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+}
+
+/* SUCESSO */
+.toast-success {
+  background-color: #16a34a !important;
+  color: #ffffff !important;
+}
+
+/* Mantém o fundo vermelho só no conteúdo */
+.toast-error {
+  background-color: #dc2626 !important;
+  color: #ffffff !important;
+}
+
+/* Remove fundo do container do snackbar */
+.toast .mdc-snackbar__surface {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+
+
+/* TEXTO */
+.toast .mdc-snackbar__label {
+  color: #ffffff !important;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* BOTÃO */
+.toast .mdc-button__label {
+  color: #ffffff !important;
+  font-weight: 600;
+}

@@ -1,0 +1,120 @@
+/* ===== FUNDO ===== */
+.login-bg {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(
+    135deg,
+    #f8fafc 0%,
+    #f1f5f9 100%
+  );
+}
+
+/* ===== CARD ===== */
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 36px 32px;
+
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* ===== TÍTULO ===== */
+.login-card h1 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #2563eb;
+  margin-bottom: 6px;
+}
+
+/* ===== SUBTÍTULO ===== */
+.subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 26px;
+}
+
+/* ===== CAMPOS ===== */
+.field {
+  margin-bottom: 16px;
+}
+
+.field input {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px;
+
+  font-size: 14px;
+  color: #1f2937;
+
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.field input::placeholder {
+  color: #9ca3af;
+}
+
+.field input:focus {
+  border-color: #2563eb;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* ===== BOTÃO PRINCIPAL ===== */
+.btn-primary {
+  width: 100%;
+  height: 44px;
+  margin-top: 6px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #2563eb;
+  color: #ffffff;
+
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.btn-primary:hover {
+  background: #1e40af;
+}
+
+.btn-primary:active {
+  transform: translateY(1px);
+}
+
+/* ===== LINK ===== */
+.btn-link {
+  margin-top: 18px;
+  background: none;
+  border: none;
+
+  font-size: 14px;
+  color: #2563eb;
+  cursor: pointer;
+}
+
+.btn-link:hover {
+  text-decoration: underline;
+}
+
+/* ===== ERRO ===== */
+.error {
+  margin-top: 14px;
+  font-size: 13px;
+  color: #dc2626;
+}
