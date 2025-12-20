@@ -1,6 +1,10 @@
 package br.com.franca.servico_service.application.mapper;
 
-import br.com.franca.servico_service.application.dto.*;
+import br.com.franca.servico_service.application.dto.ProdutoResponse;
+import br.com.franca.servico_service.application.dto.ServicoRequest;
+import br.com.franca.servico_service.application.dto.ServicoResponse;
+import br.com.franca.servico_service.application.dto.ServicoResponseComProdutos;
+import br.com.franca.servico_service.application.dto.ServicoResponseV1;
 import br.com.franca.servico_service.application.feing.ProdutoServiceClient;
 import br.com.franca.servico_service.domain.model.Servico;
 import br.com.franca.servico_service.exceptions.ProdutoNotFoundException;
@@ -61,19 +65,19 @@ public class ServicoMapper {
                 .build();
     }
 
-    public static ServicoResponse toResponse(Servico entity, ProdutoServiceClient produtoClient) {
+    // 🔧 Ajustado para receber também a internalApiKey
+    public static ServicoResponse toResponse(Servico entity,
+                                             ProdutoServiceClient produtoClient,
+                                             String internalApiKey) {
         List<ProdutoResponse> produtosDetalhes = List.of();
 
         if (entity.getPecasEnvolvidas() != null && !entity.getPecasEnvolvidas().isEmpty()) {
             try {
-                produtosDetalhes = produtoClient.buscarProdutosPorIds(entity.getPecasEnvolvidas());
+                produtosDetalhes = produtoClient.buscarProdutosPorIds(entity.getPecasEnvolvidas(), internalApiKey);
             } catch (ProdutoNotFoundException pnfe) {
-                // Normalmente não deve acontecer (validação pré-save), mas se acontecer, transforma em lista vazia
-                throw pnfe; // ou: produtosDetalhes = List.of(); // se preferir tolerância
+                throw pnfe;
             } catch (Exception e) {
-                // Erro de comunicação — log e lista vazia para não quebrar retorno
                 produtosDetalhes = List.of();
-                // log.error("Erro ao buscar produtos: {}", e.getMessage(), e);
             }
         }
 

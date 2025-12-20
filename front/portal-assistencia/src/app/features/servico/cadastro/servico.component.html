@@ -1,0 +1,73 @@
+<div class="page-container">
+  <div class="card">
+
+    <h2>Cadastro de Serviço</h2>
+    <p class="subtitle">Informe os dados do serviço</p>
+
+    <form (ngSubmit)="salvar()" class="form-container">
+
+      <div class="form-grid">
+        <mat-form-field appearance="outline">
+          <mat-label>Nome do Serviço</mat-label>
+          <input matInput [(ngModel)]="servico.nome" name="nome" required />
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Categoria</mat-label>
+          <mat-select [(ngModel)]="servico.categoria" name="categoria" required>
+            <mat-option *ngFor="let c of categorias" [value]="c">{{ c }}</mat-option>
+          </mat-select>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Nível de Complexidade</mat-label>
+          <mat-select [(ngModel)]="servico.nivelComplexidade" name="nivelComplexidade" required>
+            <mat-option *ngFor="let n of complexidades" [value]="n">{{ n }}</mat-option>
+          </mat-select>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Tempo Estimado (min)</mat-label>
+          <input matInput type="number" [(ngModel)]="servico.tempoEstimado" name="tempoEstimado" />
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Valor Mão de Obra</mat-label>
+          <input matInput type="number" [(ngModel)]="servico.valorMaodeObra" name="valorMaodeObra" required />
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Garantia (dias)</mat-label>
+          <input matInput type="number" [(ngModel)]="servico.garantia" name="garantia" />
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Prazo Atendimento (dias)</mat-label>
+          <input matInput type="number" [(ngModel)]="servico.prazoAtendimento" name="prazoAtendimento" />
+        </mat-form-field>
+
+        <mat-form-field appearance="outline">
+          <mat-label>Código do Serviço</mat-label>
+          <input matInput [(ngModel)]="servico.codigoServico" name="codigoServico" />
+        </mat-form-field>
+      </div>
+
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Descrição</mat-label>
+        <textarea matInput rows="4" [(ngModel)]="servico.descricao" name="descricao"></textarea>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Peças Envolvidas</mat-label>
+        <mat-select multiple [(ngModel)]="servico.pecasEnvolvidas" name="pecasEnvolvidas">
+          <mat-option *ngFor="let p of produtos" [value]="p.id">{{ p.nome }}</mat-option>
+        </mat-select>
+      </mat-form-field>
+
+      <button mat-raised-button color="primary" type="submit">
+        Cadastrar Serviço
+      </button>
+
+    </form>
+  </div>
+</div>

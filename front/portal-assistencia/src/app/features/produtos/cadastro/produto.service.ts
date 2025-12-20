@@ -19,5 +19,9 @@ cadastrarProduto(produto: Produto): Observable<any> {
     );
   }
 
+    listar(): Observable<any[]> {
+    return this.http.get<any[]>(`${this.apiUrl}/produtos/listarTodos`);
+  }
+
 
 }
